@@ -20,7 +20,7 @@
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
 | name           | string    | not null              |
-| price          | integer   | not null              |
+| price          | float     | not null              |
 | category       | string    | not null              |
 | body           | text      |                       |
 | description    | text      |                       |
