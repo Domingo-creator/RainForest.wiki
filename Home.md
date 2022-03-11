@@ -1,8 +1,8 @@
 #Amazon Clone 
 
 
-[MVP List](mvp-list)
-[Database Schema](database-schema)
-[Sample State](sample-state)
-[Frontend Routes and Components](frontend-routes-and-components)
-[Backend Routes](backend-routes)
++ [MVP List](mvp-list)
++ [Database Schema](database-schema)
++ [Sample State](sample-state)
++ [Frontend Routes and Components](frontend-routes-and-components)
++ [Backend Routes](backend-routes)
