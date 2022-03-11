@@ -19,11 +19,13 @@
     users: {
       11: {
         id: 11,
-        username: "mr_user",       
+        username: "mr_user",
+        email: "email@gmail.com"
       },
       25: {
         id: 25,
         username: "sir_uses_a_lot",
+        email: "email@aol.com"
       }
     },
     reviews: {
@@ -31,6 +33,8 @@
            id: 1, 
            userId: 2,
            productId: 1
+           rating: 3
+           body: 'It was awesome!'
         }
     }
     products_in_cart: {
