@@ -10,8 +10,8 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-+has_many Products_In_Cart
-+has_many Reviews
++ has_many Products_In_Cart
++ has_many Reviews
 
 
 
@@ -28,8 +28,8 @@
 | created_at     | datetime  | not null              |
 | update_at      | datatime  | not null              |
 
-+has_many Products_In_Cart
-+has_many Reviews
++ has_many Products_In_Cart
++ has_many Reviews
 
 
 # Reviews
@@ -43,8 +43,8 @@
 | create_at   | datetime  | not null                               |
 | updated_at  | datetime  | not null                               |
 
-+belongs_to User
-+belongs_to Product
++ belongs_to User
++ belongs_to Product
 
 # Products_In_Cart
 | column name | data type | details                                |
@@ -53,6 +53,6 @@
 | user_id     | integer   | not null, foreign key, indexed         |
 | product_id  | integer   | not null, foreign key, indexed         |
 
-+belongs_to User
-+belongs_to Product
++ belongs_to User
++ belongs_to Product
 
