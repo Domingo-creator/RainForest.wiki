@@ -1,4 +1,4 @@
-#Users
+# Users
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -15,7 +15,7 @@ has_many Reviews
 
 
 
-#Products
+# Products
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
@@ -32,7 +32,7 @@ has_many Products_In_Cart
 has_many Reviews
 
 
-#Reviews
+# Reviews
 | column name | data type | details                                |
 |-------------|-----------|----------------------------------------|
 | id          | integer   | not null, primary key, indexed, unique |
@@ -46,7 +46,7 @@ has_many Reviews
 belongs_to User
 belongs_to Product
 
-#Products_In_Cart
+# Products_In_Cart
 | column name | data type | details                                |
 |-------------|-----------|----------------------------------------|
 | id          | integer   | not null, primary key, indexed, unique |
