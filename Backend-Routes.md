@@ -3,18 +3,18 @@ GET / StaticPagesController#root
 
 ## API Endpoints
 ### users
-- GET /api/users/:id -return users's transactions
-- POST /api/users -create new user
+- GET /api/users/:id - Return users's information
+- POST /api/users - Create new user
 ### products
-- GET /api/products/search+term -return list of products based on the search
-- GET /api/products/:id -return a specific product
+- GET /api/products/:searchTerm - Return search results
+- GET /api/products/:id -Return product with corresponding id
 ### categories
-- GET /api/categories/name/products -return list of products for that category
+- GET /api/categories/name/products - Return list of products for that category
 ### comments
-- POST /api/comments/:id -submit a comment
-- DELETE /api/comments/:id - delete a comment
-- PATCH /api/comments/:id - edit a comment
+- POST /api/comments/:id - Submit a review
+- DELETE /api/comments/:id - Delete a review
+- PATCH /api/comments/:id - Edit a review
 ### cart_items
-- POST api/cart_items/:id -add to cart
-- PATCH api/cart_items/:id -update cart items
-- DELETE api/cart_items/:id -delete an item from cart
+- POST api/cart_items/:id - Add item to cart
+- PATCH api/cart_items/:id - Update cart item 
+- DELETE api/cart_items/:id - Remove cart item 
