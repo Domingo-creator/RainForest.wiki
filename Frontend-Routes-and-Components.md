@@ -1,18 +1,23 @@
 #Frontend Routes
 + /
+
 Root
 
 + /login
-  SessionForm
+  
+SessionForm
 
 + /signup
-  SessionForm
+  
+SessionForm
 
 + /products
-  ProductsIndex
+  
+ProductsIndex
 
 + /products/:id
-  ProductsShow
+  
+ProductsShow
   ReviewsShow
 
 + /reviews/new
