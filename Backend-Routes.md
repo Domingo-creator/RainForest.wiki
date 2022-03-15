@@ -1,7 +1,7 @@
-##HTML
+## HTML
 GET / StaticPagesController#root
 
-##API Endpoints
+## API Endpoints
 users
 GET /api/users/:id -return users's transactions
 POST /api/users -create new user
