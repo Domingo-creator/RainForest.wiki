@@ -1,26 +1,26 @@
 # Frontend Routes
 
-+ `/`
-######  ++ `Root`
+- `/`
+###### +  `Root`
 
-+ `/login`
-###### - `SessionForm`
+- `/login`
+###### + `SessionForm`
 
-+ `/signup`
-######  - `SessionForm`
+- `/signup`
+######  + `SessionForm`
 
-+ `/products`
-######  - `ProductsIndex`
+- `/products`
+######  + `ProductsIndex`
 
-+ `/products/:id`
-###### - `ProductsShow`
-###### - `ReviewsShow`
+- `/products/:id`
+###### + `ProductsShow`
+###### + `ReviewsShow`
 
-+ `/reviews/new`
-###### - `ReviewsForm`
+- `/reviews/new`
+###### + `ReviewsForm`
 
-+ `/reviews/:id/edit`
-###### - `ReviewsForm`
+- `/reviews/:id/edit`
+###### + `ReviewsForm`
 
-+ `/cart`
-###### `CartIndex`
+- `/cart`
+###### + `CartIndex`
