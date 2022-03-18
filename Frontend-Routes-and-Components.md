@@ -12,14 +12,14 @@
 #### `/products`
 + `ProductsIndex`
 
-#### `/products/:id`
+#### `/products/:prodcutId`
 + `ProductsShow`
 + `ReviewsShow`
 
 #### `/reviews/new`
 + `ReviewsForm`
 
-#### `/reviews/:id/edit`
+#### `/reviews/:productId/edit`
  + `ReviewsForm`
 
 #### `/cart`
