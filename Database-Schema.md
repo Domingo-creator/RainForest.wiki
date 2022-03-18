@@ -1,4 +1,4 @@
-# Users
+# `users`
 
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
@@ -10,12 +10,12 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ has_many `Cart_Items`
-+ has_many `Reviews`
++ `has_many cart_Items`
++ `has_many reviews`
 
 
 
-# Products
+# `products`
 | column name      | data type | details               |
 |------------------|-----------|-----------------------|
 | `id`             | integer   | not null, primary key |
@@ -28,11 +28,11 @@
 | `created_at`     | datetime  | not null              |
 | `update_at`      | datatime  | not null              |
 
-+ has_many `Cart_Items`
-+ has_many `Reviews`
++ `has_many cart_items`
++ `has_many reviews`
 
 
-# Reviews
+# `reviews`
 | column name   | data type | details                                |
 |---------------|-----------|----------------------------------------|
 | `id`          | integer   | not null, primary key, indexed, unique |
@@ -43,19 +43,19 @@
 | `create_at`   | datetime  | not null                               |
 | `updated_at`  | datetime  | not null                               |
 
-+ belongs_to `User`
-+ belongs_to `Product`
++ `belongs_to user`
++ `belongs_to product`
 + foreign key `user_id` references `users` table
 + foreign key `product_id` references `products` table
 
-# Cart_Items
+# `cart_items`
 | column name   | data type | details                                |
 |---------------|-----------|----------------------------------------|
 | `id`          | integer   | not null, primary key, indexed, unique |
 | `user_id`     | integer   | not null, foreign key, indexed         |
 | `product_id`  | integer   | not null, foreign key, indexed         |
 
-+ belongs_to `User`
-+ belongs_to `Product`
++ `belongs_to user`
++ `belongs_to product`
 + foreign key `user_id` references `users` table
 + foreign key `product_id` references `product` table
