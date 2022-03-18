@@ -37,7 +37,7 @@
            body: 'It was awesome!'
         }
     }
-    products_in_cart: {
+    cartItems: {
         1: {
            id: 1, 
            userId: 2,
