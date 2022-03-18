@@ -1,4 +1,6 @@
-#Amazon Clone 
+Welcome to the RainForest wiki!
+
+## RainForest Design Documents 
 
 
 + [MVP List](mvp-list)
