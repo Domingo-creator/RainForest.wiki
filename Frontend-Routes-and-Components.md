@@ -1,7 +1,7 @@
 # Frontend Routes
 
 - `/`
--+  `Root`
+# +  `Root`
 
 - `/login`
 + `SessionForm`
