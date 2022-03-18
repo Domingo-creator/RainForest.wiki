@@ -35,7 +35,7 @@
 # Reviews
 | column name | data type | details                                |
 |-------------|-----------|----------------------------------------|
-| id          | integer   | not null, primary key, indexed, unique |
+| \id          | integer   | not null, primary key, indexed, unique |
 | user_id     | integer   | not null, foreign key, indexed         |
 | product_id  | integer   | not null, foreign key, indexed         |
 | rating      | integer   | not null                               |
@@ -45,6 +45,8 @@
 
 + belongs_to User
 + belongs_to Product
++ foreign key user_id references User table
++ foreign key product_id references Product table
 
 # Products_In_Cart
 | column name | data type | details                                |
@@ -55,4 +57,5 @@
 
 + belongs_to User
 + belongs_to Product
-
++ foreign key user_id references User table
++ foreign key product_id references Product table
