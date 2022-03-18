@@ -35,7 +35,7 @@
 # Reviews
 | column name | data type | details                                |
 |-------------|-----------|----------------------------------------|
-| `id          | integer   | not null, primary key, indexed, unique |
+| ` id          | integer   | not null, primary key, indexed, unique |
 | user_id     | integer   | not null, foreign key, indexed         |
 | product_id  | integer   | not null, foreign key, indexed         |
 | rating      | integer   | not null                               |
