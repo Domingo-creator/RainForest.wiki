@@ -10,7 +10,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ has_many `Products_In_Cart`
++ has_many `Cart_Items`
 + has_many `Reviews`
 
 
@@ -28,7 +28,7 @@
 | `created_at`     | datetime  | not null              |
 | `update_at`      | datatime  | not null              |
 
-+ has_many `Products_In_Cart`
++ has_many `Cart_Items`
 + has_many `Reviews`
 
 
@@ -48,7 +48,7 @@
 + foreign key `user_id` references `users` table
 + foreign key `product_id` references `products` table
 
-# Products_In_Cart
+# Cart_Items
 | column name   | data type | details                                |
 |---------------|-----------|----------------------------------------|
 | `id`          | integer   | not null, primary key, indexed, unique |
