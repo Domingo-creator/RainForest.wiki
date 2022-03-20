@@ -12,7 +12,7 @@
 #### `/products`
 + `ProductsIndex`
 
-#### `/products/:prodcutId`
+#### `/products/:productId`
 + `ProductsShow`
 + `ReviewsShow`
 
