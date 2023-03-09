@@ -61,3 +61,17 @@
 + `belongs_to product`
 + foreign key `user_id` references `users` table
 + foreign key `product_id` references `product` table
+
+# `prev_purchases`
+| column name      | data type | details                                |
+|------------------|-----------|----------------------------------------|
+| `id`             | integer   | not null, primary key, indexed, unique |
+| `user_id`        | integer   | not null, foreign key, indexed         |
+| `product_id`     | integer   | not null, foreign key, indexed         |
+| `quantity`       | integer   |                                        |
+| `order_number`.  | integer   | not null, indexed                      |
+
++ `belongs_to user`
++ `belongs_to product`
++ foreign key `user_id` references `users` table
++ foreign key `product_id` references `product` table
