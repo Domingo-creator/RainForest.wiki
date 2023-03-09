@@ -69,6 +69,7 @@
 | `user_id`        | integer   | not null, foreign key, indexed         |
 | `product_id`     | integer   | not null, foreign key, indexed         |
 | `quantity`       | integer   |                                        |
+| `unit_price`     | float     |                                        |
 | `order_number`.  | integer   | not null, indexed                      |
 
 + `belongs_to user`
