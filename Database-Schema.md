@@ -55,7 +55,7 @@
 | `user_id`        | integer   | not null, foreign key, indexed         |
 | `product_id`     | integer   | not null, foreign key, indexed         |
 | `quantity`       | integer   |                                        |
-| `saved_for_later`| boolean.  |                                        | 
+| `saved_for_later`| boolean   |                                        | 
 
 + `belongs_to user`
 + `belongs_to product`
