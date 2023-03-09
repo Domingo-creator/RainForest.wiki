@@ -49,11 +49,13 @@
 + foreign key `product_id` references `products` table
 
 # `cart_items`
-| column name   | data type | details                                |
-|---------------|-----------|----------------------------------------|
-| `id`          | integer   | not null, primary key, indexed, unique |
-| `user_id`     | integer   | not null, foreign key, indexed         |
-| `product_id`  | integer   | not null, foreign key, indexed         |
+| column name     | data type | details                                |
+|-----------------|-----------|----------------------------------------|
+| `id`            | integer   | not null, primary key, indexed, unique |
+| `user_id`       | integer   | not null, foreign key, indexed         |
+| `product_id`    | integer   | not null, foreign key, indexed         |
+| 'quantity'.     | integer   |                                        |
+| 'saved_for_later| boolean.  |                                        | 
 
 + `belongs_to user`
 + `belongs_to product`
